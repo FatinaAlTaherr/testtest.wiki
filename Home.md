@@ -32,6 +32,8 @@ HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volu
 ![UMLDiagram](https://github.com/user-attachments/assets/7d32c444-937c-4ac4-9d2c-e6391fc74f65)
 - 📝 For higher resolution, download the UML file from <a href="https://drive.google.com/file/d/1qY6CHU7LW_4bbohulh888YYd0WM7cZ4e/view?usp=sharing">Click here!</a>
 <br>
+
+
 ### Project Architecture
 HopeConnect is built using a modular and layered architecture to ensure scalability and clean separation of concerns. The main components are:
 
