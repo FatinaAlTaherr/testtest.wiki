@@ -24,6 +24,13 @@ HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volu
 
 <br>
 
+
+<br>
+
+### UML Diagram
+![UMLDiagram](https://github.com/user-attachments/assets/7d32c444-937c-4ac4-9d2c-e6391fc74f65)
+- 📝 For higher resolution, download the UML file from <a href="https://drive.google.com/file/d/1qY6CHU7LW_4bbohulh888YYd0WM7cZ4e/view?usp=sharing">Click here!</a>
+
 ### Project Architecture
 HopeConnect is built using a modular and layered architecture to ensure scalability and clean separation of concerns. The main components are:
 
@@ -55,7 +62,7 @@ This structure enhances maintainability, testability, and scalability.
 
 ### File Structure
 &nbsp; &nbsp; 
-![rsz_1wewee](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/7fe4dd55-86d9-46cb-9ca1-16b199ee77de)
+![FileStructure](https://github.com/user-attachments/assets/cc8689f6-874f-4828-83db-92d3d99e026b)
 
 
 
@@ -102,16 +109,8 @@ API is fully documented and accessible via Postman. Visit the following link onc
 🎥 Click here to view the demo <a href="Demo Link">🚀 View Demo</a> .
 
 
-<br>
-
-### UML Diagram
-![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/2789dce3-5244-41cb-b8b8-4693cab7d6d5)
-- 📝 For higher resolution, download the UML file from <a href="https://drive.google.com/file/d/1qY6CHU7LW_4bbohulh888YYd0WM7cZ4e/view?usp=sharing">Click here!</a>
 
 
-<div align="center">
-HopeConnect revolves around managing orphanages and their internal operations. Each orphanage has a list of orphans, sponsors, and staff. Users can donate, sponsor, or volunteer. Real-time collaboration is enabled through chat.
-</div>
 
 <br>
 <br>
