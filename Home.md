@@ -1,7 +1,7 @@
 <br>
 
 ## Welcome to the HopeConnect Project Wiki 💜
-![d7a25536eec44c0c93d84b49c18b65a1_LE_upscale_balanced_x4](https://github.com/user-attachments/assets/53299a47-b988-4bc2-adde-393cab50983b)
+![d7a25536eec44c0c93d84b49c18b65a1_LE_upscale_balanced_x4](https://github.com/user-attachments/assets/b95f1f00-4604-43a4-b5f7-970402138e26)
 
 ### Overview
 HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volunteers by simplifying and enhancing the management of orphan care activities. The project fosters transparency, accountability, and collaboration through technology, providing a centralized space for user management, sponsorship, resource tracking, and community engagement.
