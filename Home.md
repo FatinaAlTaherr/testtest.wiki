@@ -4,13 +4,13 @@
 ![d7a25536eec44c0c93d84b49c18b65a1_LE_upscale_balanced_x4](https://github.com/user-attachments/assets/b95f1f00-4604-43a4-b5f7-970402138e26)
 
 
-### Overview
+### 💜 Overview
 HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volunteers by simplifying and enhancing the management of orphan care activities. The project fosters transparency, accountability, and collaboration through technology, providing a centralized space for user management, sponsorship, resource tracking, and community engagement.
 <br>
 <br>
 
 
-### Core Features
+### 💜 Core Features
 1. **User Management**: Streamlined onboarding and role-based access control for admins, sponsors, and orphanage staff.
 2. **Orphanage & Orphan Records**: Comprehensive database of orphanages and their respective children, including personal, educational, and medical information.
 3. **Sponsorship Management**: Sponsors can view, select, and track the progress of orphans they support.
@@ -20,7 +20,7 @@ HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volu
 
 <br>
 
-### Additional Features
+### 💜 Additional Features
 1. **Real-time Chat System**: Two-way communication between sponsors, staff, and volunteers allows efficient collaboration. Each group has its own dedicated chat channel per event.
 2. **External APIs**: Integrated APIs are used to enhance data accuracy and automate specific operations such as email verification, weather-based planning for events, etc.
 
@@ -29,13 +29,13 @@ HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volu
 
 <br>
 
-### UML Diagram
+### 💜 UML Diagram
 ![UMLDiagram](https://github.com/user-attachments/assets/7d32c444-937c-4ac4-9d2c-e6391fc74f65)
 - 📝 For higher resolution, download the UML file from <a href="https://drive.google.com/file/d/1qY6CHU7LW_4bbohulh888YYd0WM7cZ4e/view?usp=sharing">Click here!</a>
 <br>
 
 
-### Project Architecture
+### 💜 Project Architecture
 HopeConnect is built using a modular and layered architecture to ensure scalability and clean separation of concerns. The main components are:
 
 - **Backend**: Built using **Spring Boot**, delivering RESTful APIs to manage all core logic and data.
@@ -45,7 +45,7 @@ HopeConnect is built using a modular and layered architecture to ensure scalabil
 
 <br>
 
-### Why SpringBoot?
+### 💜 Why SpringBoot?
 
 Spring Boot accelerates backend development by offering **auto-configuration**, eliminating the need for excessive setup. It supports **embedded servers**, making deployment straightforward. Combined with **Spring libraries** for security, data access, and messaging, Spring Boot is ideal for building modular and scalable applications like HopeConnect.
 
@@ -58,13 +58,13 @@ This structure enhances maintainability, testability, and scalability.
 
 <br>
 
-### Motivation for Technology Choices
+### 💜 Motivation for Technology Choices
 - **RabbitMQ**: Chosen for reliable, asynchronous communication — ideal for the internal chat system.
 - **MySQL**: A widely-used, relational DBMS that is reliable, performant, and easy to manage in both local and cloud environments.
 
 <br>
 
-### File Structure
+### 💜 File Structure
 &nbsp; &nbsp; 
 ![FileStructure](https://github.com/user-attachments/assets/cc8689f6-874f-4828-83db-92d3d99e026b)
 
@@ -104,12 +104,12 @@ This structure ensures a clear separation of concerns, making the project modula
 
 <br>
 
-### API Documentation
+### 💜 API Documentation
 API is fully documented and accessible via Postman. Visit the following link once the backend server is running: <a href=""><strong>API documentation</strong></a>. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 
 <br>
 
-### Demo
+### 💜 Demo
 🎥 Click here to view the demo <a href="Demo Link">🚀 View Demo</a> .
 
 
