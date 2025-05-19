@@ -64,4 +64,29 @@ Provides user information endpoints (requires authentication).
 
 ## Payloads
 ### RegisterPayload
+- **Fields:**
+* email, password, fullName, phoneNumber, role
+
+### AuthenticationPayload
+- **Fields:**
+* email, password
+
+### AuthenticationResponse
+- **Fields:**
+* **token**: JWT token for authenticated sessions
+
+
+## Flow
+1. User registers via /register endpoint
+2. System validates input, encodes password, saves user, and returns JWT
+3. For login, user authenticates via /authenticate endpoint
+4. System validates credentials and returns JWT if valid
+5. Client includes JWT in Authorization header for subsequent requests
+6. Protected endpoints verify JWT and check authorities
+
+## Error Handling
+- 404 for non-existent users
+- 400 for invalid requests
+- 500 for server/geocoding errors
+- Spring Security handles authentication failures
 
