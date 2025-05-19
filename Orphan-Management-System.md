@@ -1,4 +1,3 @@
-# Orphan Management System
 
 ## Overview
 The Orphan Management System provides comprehensive functionality for managing orphanages and their associated orphans. It includes features for orphanage registration, verification, orphan records management, and reporting. The system implements role-based access control with different permissions for admin, orphanage owners, donors, and sponsors.
