@@ -65,7 +65,7 @@ This structure enhances maintainability, testability, and scalability.
 <br>
 
 ### 💜 File Structure
-&nbsp; &nbsp; 
+&nbsp;
 ![FileStructure](https://github.com/user-attachments/assets/cc8689f6-874f-4828-83db-92d3d99e026b)
 
 
