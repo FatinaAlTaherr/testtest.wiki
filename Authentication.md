@@ -17,7 +17,7 @@ Represents a user entity in the system.
 ### Role
 Enum representing user roles in the system.
 - **Attributes:**
-ADMIN, USER, etc. (customizable based on requirements)
+ADMIN, USER, DONOR, SPONSOR, ORPHANAGE_OWNER.
 
 
 ## Services
