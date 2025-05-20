@@ -1,5 +1,3 @@
-# Donation Management System - Dashboards
-
 ## Overview
 The dashboard system provides tailored views for donors and orphanages to track donations, impact, and performance metrics.
 
