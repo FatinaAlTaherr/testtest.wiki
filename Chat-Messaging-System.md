@@ -85,7 +85,6 @@ Manages chat message operations via REST API.
 ## Technical Details
 - **RabbitMQ Configuration:**
   - JSON message format
-  - Single "eventQueue" for all events
   - Manual acknowledgement mode
 - **Storage:**
   - In-memory ConcurrentMap storage
