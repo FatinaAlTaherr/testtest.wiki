@@ -30,7 +30,7 @@ HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volu
 
 ### 💜 UML Diagram
 ![image](https://github.com/user-attachments/assets/16455e28-1623-4da0-a2ac-7fdb4fa2678f)
-- 📝 For higher resolution, download the UML file from <a href="https://drive.google.com/file/d/1aQqsH-hmJCCRnNY-emhCHqvTrsRAz6Yh/view?usp=sharing">Click here!</a>
+- 📝 For higher resolution, download the UML file from <a href="https://drive.google.com/file/d/1aQqsH-hmJCCRnNY-emhCHqvTrsRAz6Yh/view?usp=sharing">Here!</a>
 <br>
 
 
